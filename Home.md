@@ -11,7 +11,6 @@
 * [CSS breytur W3Schools](https://www.w3schools.com/css/css3_variables.asp)
 * [Moz:lla, CSS eigindi - CSS Custom Properties](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties)
 * [Breytilegt litaþema](https://dev.to/fabiogiolito/create-a-color-theme-with-these-upcoming-css-features-4o83)
-* [CSS calc('litaskali)](https://blog.jim-nielsen.com/2021/css-relative-colors/)
 * [Create better themes with css variables](https://blog.logrocket.com/create-better-themes-with-css-variables/)
 
 
