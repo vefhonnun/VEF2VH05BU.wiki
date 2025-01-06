@@ -4,7 +4,7 @@
 
 ### Skil 
 
-* Afþjöppun **Zip** skráa - Windows 11
+* Þjöppun **Zip** skráa - Windows 11
   * [Leiðbeiningar á ensku - Youtube video](https://www.youtube.com/watch?v=a_7oAFR7jOY)
-* Afþjöppun **Zip** skráa - Macintosh
+* Þjöppun **Zip** skráa - Macintosh
   * [Leiðbeiningar á ensku - Youtube video](https://www.youtube.com/watch?v=91pbAnhOKgc)
