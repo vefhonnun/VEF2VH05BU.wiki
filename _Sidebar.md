@@ -1,8 +1,8 @@
-### Undirbúningur 
+Farið er yfir tæknilegar lausnir verkefna í kennslustundum og nemendur vinna tímaverkefni vikulega út frá innleggi kennara. 
 
-- [GIT innsetnig (install)](https://vefhonnun.github.io/verkefnaskil/git_innsetning.html)
-
-### Skil 
+* Öllum verkefnum er skilað í INNU í .zip skrá (_Compressed folder_)
+* Yfirferð verkefna miðast við stöðu verkefna á skiladegi sem er tilgreindur í INNU 
+* Einkunn er gefin fyrir verkefnin í Innu að loknum skilafresti.
 
 * Þjöppun **Zip** skráa - Windows 11
   * [Leiðbeiningar á ensku - Youtube video](https://www.youtube.com/watch?v=a_7oAFR7jOY)
