@@ -37,7 +37,7 @@
 
 #### Form validation
 
-* [HTML5 Form Validation](http://www.the-art-of-web.com/html/html5-form-validation/)
+* [HTML &lt;input> pattern Attribute](https://www.w3schools.com/tags/att_input_pattern.asp)
 * [W3Schools Form attributes](http://www.w3schools.com/html/html_form_attributes.asp)
 * [Form Data Validation](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/Forms/Data_form_validation)
 * [input date, time fix](https://stackoverflow.com/questions/14946091/are-there-any-style-options-for-the-html5-date-picker?newreg=23b233a466f14c6e851d6e948e96d7ee)
