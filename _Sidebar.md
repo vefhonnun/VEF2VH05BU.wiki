@@ -1,4 +1,4 @@
-Farið er yfir tæknilegar lausnir verkefna í kennslustundum og nemendur vinna tímaverkefni út frá innleggi kennara. 
+Farið er yfir tæknilegar lausnir verkefna í kennslustundum og nemendur vinna að eigin verkefni út frá innleggi kennara. 
 
 * Öllum verkefnum er skilað í INNU í .zip skrá (_Compressed folder_)
 * Yfirferð verkefna miðast við stöðu verkefna á skiladegi sem er tilgreindur í INNU 
