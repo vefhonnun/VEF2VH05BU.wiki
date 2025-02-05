@@ -91,7 +91,8 @@
   * [Code pen](https://codepen.io/rokobuljan/pen/XXzqKQ)
   * [Code pen](https://codepen.io/maheshambure21/pen/qZZrxy)
   * [Code pen](https://codepen.io/paulnoble/pen/ZYOzLG)
-  * [Code pen](https://codepen.io/jaskiranchhokar/pen/wmGXav)  
+  * [Code pen](https://codepen.io/jaskiranchhokar/pen/wmGXav) 
+* [Upptalning með CSS](https://css-tricks.com/animating-number-counters/#aa-the-new-school-css-solution) 
 * Safnsíður
   * [CSS Text Animations](https://freefrontend.com/css-text-animations/)
   * [CSS3 slideshow dæmi](https://codeshack.io/pure-css3-image-slideshow-example/)
