@@ -47,8 +47,7 @@
 #### Flóknir stílar - Complex Selectors
 
 * [Shayhowe, Flóknar stílsetningar - Complex Selectors](https://learn.shayhowe.com/advanced-html-css/complex-selectors/)
-* [Harmonikkulisti](https://code-boxx.com/simple-responsive-accordion-pure-css/)
-* [Can I Use **Details & Summary** elements?](https://caniuse.com/?search=details)
+* [Harmonikkulisti **Details & Summary** tögin](https://www.w3schools.com/tags/tag_details.asp)
 * [Pop up Modal](https://codepen.io/imprakash/pen/GgNMXO)
 
 ---
@@ -139,11 +138,6 @@
 * [How to Create a Landing Page That Will Sell Your Software Product](https://bamboolab.eu/blog/development/how-to-create-a-landing-page-that-will-sell-your-software-product)
 * [UX Checklist](https://uxchecklist.github.io/)
 * [52 weeks of UX](http://52weeksofux.com/post/475093254/10-principles-of-ux) 
-
-
-#### Compressed CSS 
-* [How To Merge Or Combine Multiple Files Into A Single File](https://www.youtube.com/watch?v=2VrfUyyqdEc)
-* Visual Studio Code -> Extensions -> **CSS Compressor**
 
 ---
 
