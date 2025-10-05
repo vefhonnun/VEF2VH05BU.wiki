@@ -1,10 +1,9 @@
 ## VEFÞ2H05U - bjargir
 
-####  _CSS mini framework_
+####  CSS
 
-* [New.css](https://github.com/xz/new.css)
+* [Pico CSS (_framework_)](https://picocss.com/docs)
 * [Portal - Minimal CSS](https://github.com/dohliam/dropin-minimal-css)
-<!--* [Barebones](https://acahir.github.io/Barebones/) gamla settið tekið út-->
 
 #### CSS breytur
 
