@@ -71,6 +71,7 @@
 #### Kvikun - Animation
 
 * [W3Schools CSS Animation](https://www.w3schools.com/css/css3_animations.asp)
+* [CSS Animations Rocks](https://cssanimation.rocks/)
 * [CSS transitions](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Transitions/Using_CSS_transitions)
 * [Animation timing funtion](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-timing-function)
 * [Animate Style](https://animate.style/)
