@@ -76,6 +76,7 @@
 * [Animation timing funtion](https://developer.mozilla.org/en-US/docs/Web/CSS/animation-timing-function)
 * [Animate Style](https://animate.style/)
 * [Slideshow w3.org](https://www.w3.org/Style/Examples/007/slideshow.en.html#top)
+* [Free frontend sliders](https://freefrontend.com/css-sliders/)
 * [Slideshow CSS](https://css-tricks.com/css-only-carousel/)
 * [Cubic Bezier](https://cubic-bezier.com/)
 * [Using Cubic Besier](https://css-tricks.com/advanced-css-animation-using-cubic-bezier/)
