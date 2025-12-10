@@ -11,6 +11,7 @@
 * [Moz:lla, CSS eigindi - CSS Custom Properties](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties)
 * [Breytilegt litaþema](https://dev.to/fabiogiolito/create-a-color-theme-with-these-upcoming-css-features-4o83)
 * [Create better themes with css variables](https://blog.logrocket.com/create-better-themes-with-css-variables/)
+* [Advanced styling effects](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Advanced_styling_effects)
 
 
 #### CSS _Grid_ skipulag 
