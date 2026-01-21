@@ -3,6 +3,7 @@
 ####  CSS
 
 * [Pico CSS (_framework_)](https://picocss.com/docs)
+* [Pico CSS sýnidæmi (Code sanbox)](https://codesandbox.io/embed/4mrnhq?view=Editor+%2B+Preview&module=%2Fjs%2Fmodal.js)
 * [Portal - Minimal CSS](https://github.com/dohliam/dropin-minimal-css)
 
 #### CSS breytur
