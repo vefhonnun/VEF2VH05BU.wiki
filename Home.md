@@ -48,7 +48,7 @@
 #### Flóknir stílar - Complex Selectors
 
 * [Shayhowe, Flóknar stílsetningar - Complex Selectors](https://learn.shayhowe.com/advanced-html-css/complex-selectors/)
-* [W3Scholls CSS Selectors](https://www.w3schools.com/cssref/css_selectors.php)
+* [W3Schools  CSS Selectors](https://www.w3schools.com/cssref/css_selectors.php)
 * [Harmonikkulisti **Details & Summary** tögin](https://www.w3schools.com/tags/tag_details.asp)
 <!-- [Pop up Modal CSS lausn](https://codepen.io/imprakash/pen/GgNMXO) -->
 
